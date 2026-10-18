@@ -2,159 +2,7 @@
 
 ---
 
-## 简体中文
 
-> 当用户需要操作 P-Todo 待办应用时使用此 skill。
-> 触发词：待办、任务、P-Todo、todo、task、タスク、作業、tâche、할일、Aufgabe、tarea、tarefa
-
-**前置条件：** P-Todo 应用已启动（端口 9527），访问 `http://localhost:9527/api/health` 确认服务正常。
-
-**端口：** 9527（可在设置页修改，修改后需重启）
-**数据库：** SQLite，位于 `~/P-Todo/data/P-Todo.db`
-**日志：** `~/P-Todo/data/P-Todo.log`
-**支持语言：** zh, zh-TW, en, ja, ko, fr, de, es, pt
-
-### 健康检查
-```
-GET /api/health
-```
-
-### 待办管理
-```
-GET    /api/todos              获取所有待办
-GET    /api/todos/{id}         获取单个待办
-POST   /api/todos              创建待办（body: {title, description, priority, assigneeId, dueDate, tags}）
-PUT    /api/todos/{id}         更新待办
-DELETE /api/todos/{id}         删除待办
-POST   /api/todos/{id}/complete 切换完成状态
-POST   /api/todos/{id}/claim   认领待办（body: {userId}，指派并置为进行中）
-```
-
-### 评论
-```
-GET    /api/todos/{id}/comments  获取待办评论
-POST   /api/todos/{id}/comments  添加评论（body: {userId, content}）
-DELETE /api/comments/{id}        删除评论
-```
-
-### 用户管理
-```
-GET    /api/users              获取所有用户
-POST   /api/users              创建用户（body: {name}）
-PUT    /api/users/{id}         更新用户
-DELETE /api/users/{id}         删除用户
-```
-
-### 统计与搜索
-```
-GET    /api/stats              获取统计数据
-GET    /api/search?q=keyword   搜索待办
-```
-
-### 设置
-```
-GET    /api/settings/sound     获取音效路径
-POST   /api/settings/sound     设置音效路径（body: {path}）
-GET    /api/settings/language  获取当前语言
-POST   /api/settings/language  切换语言（body: {lang}，如 "zh"/"en"/"ja"）
-POST   /api/export             导出数据（body: {format: "json"|"csv", path: "可选，仅限导出目录 ~/P-Todo/export 内的文件名"}）
-```
-
-### 优先级
-`LOW`（低）、`MEDIUM`（中）、`HIGH`（高）、`URGENT`（紧急）
-
-### 调用示例
-```bash
-# 创建待办
-curl -X POST http://localhost:9527/api/todos \
-  -H "Content-Type: application/json" \
-  -d '{"title":"买菜","priority":"HIGH","assigneeId":"user-001"}'
-
-# 获取所有待办
-curl http://localhost:9527/api/todos
-
-# 切换完成状态
-curl -X POST http://localhost:9527/api/todos/{id}/complete
-```
-
----
-
-## 繁體中文
-
-> 當使用者需要操作 P-Todo 待辦應用時使用此 skill。
-> 觸發詞：待辦、任務、P-Todo、todo、task、タスク、作業、tâche、할일、Aufgabe、tarea、tarefa
-
-**前置條件：** P-Todo 應用已啟動（連接埠 9527），存取 `http://localhost:9527/api/health` 確認服務正常。
-
-**連接埠：** 9527（可在設定頁修改，修改後需重啟）
-**資料庫：** SQLite，位於 `~/P-Todo/data/P-Todo.db`
-**日誌：** `~/P-Todo/data/P-Todo.log`
-**支援語言：** zh, zh-TW, en, ja, ko, fr, de, es, pt
-
-### 健康檢查
-```
-GET /api/health
-```
-
-### 待辦管理
-```
-GET    /api/todos              取得所有待辦
-GET    /api/todos/{id}         取得單個待辦
-POST   /api/todos              建立待辦（body: {title, description, priority, assigneeId, dueDate, tags}）
-PUT    /api/todos/{id}         更新待辦
-DELETE /api/todos/{id}         刪除待辦
-POST   /api/todos/{id}/complete 切換完成狀態
-POST   /api/todos/{id}/claim   認領待辦（body: {userId}，指派並設為進行中）
-```
-
-### 評論
-```
-GET    /api/todos/{id}/comments  取得待辦評論
-POST   /api/todos/{id}/comments  新增評論（body: {userId, content}）
-DELETE /api/comments/{id}        刪除評論
-```
-
-### 使用者管理
-```
-GET    /api/users              取得所有使用者
-POST   /api/users              建立使用者（body: {name}）
-PUT    /api/users/{id}         更新使用者
-DELETE /api/users/{id}         刪除使用者
-```
-
-### 統計與搜尋
-```
-GET    /api/stats              取得統計資料
-GET    /api/search?q=keyword   搜尋待辦
-```
-
-### 設定
-```
-GET    /api/settings/sound     取得音效路徑
-POST   /api/settings/sound     設定音效路徑（body: {path}）
-GET    /api/settings/language  取得目前語言
-POST   /api/settings/language  切換語言（body: {lang}，如 "zh"/"en"/"ja"）
-POST   /api/export             匯出資料（body: {format: "json"|"csv", path: "可選，僅限匯出目錄 ~/P-Todo/export 內的檔案名"}）
-```
-
-### 優先順序
-`LOW`（低）、`MEDIUM`（中）、`HIGH`（高）、`URGENT`（緊急）
-
-### 呼叫範例
-```bash
-# 建立待辦
-curl -X POST http://localhost:9527/api/todos \
-  -H "Content-Type: application/json" \
-  -d '{"title":"買菜","priority":"HIGH","assigneeId":"user-001"}'
-
-# 取得所有待辦
-curl http://localhost:9527/api/todos
-
-# 切換完成狀態
-curl -X POST http://localhost:9527/api/todos/{id}/complete
-```
-
----
 
 ## English
 
@@ -282,7 +130,7 @@ GET    /api/stats              統計データ取得
 GET    /api/search?q=keyword   タスク検索
 ```
 
-### 設定
+### Settings
 ```
 GET    /api/settings/sound     音声パス取得
 POST   /api/settings/sound     音声パス設定（body: {path}）
@@ -292,7 +140,7 @@ POST   /api/export             データエクスポート（body: {format: "jso
 ```
 
 ### 優先度
-`LOW`（低）、`MEDIUM`（中）、`HIGH`（高）、`URGENT`（緊急）
+`LOW`, `MEDIUM`, `HIGH`, `URGENT`
 
 ### 使用例
 ```bash
