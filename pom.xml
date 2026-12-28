@@ -6,7 +6,7 @@
 
     <groupId>com.teamtodo</groupId>
     <artifactId>P-Todo</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>jar</packaging>
 
     <name>P-Todo</name>

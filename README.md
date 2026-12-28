@@ -3,8 +3,8 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue?logo=windows)
 ![Java](https://img.shields.io/badge/Java-25-orange?logo=openjdk)
 ![JavaFX](https://img.shields.io/badge/JavaFX-26-red)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Release](https://img.shields.io/badge/Release-v1.0.0-brightgreen)
+![License](https://img.shields.io/badge/License-MIT--style%20%2B%20attribution%20%2B%20Anthropic%20exclusion-green)
+![Release](https://img.shields.io/badge/Release-v1.0.1-brightgreen)
 
 > 📖 **简体中文请查看：[说明.md](说明.md)**（项目完整文档、架构设计、开发指南）
 
@@ -14,7 +14,7 @@
 
 A lightweight, high-performance desktop todo application for individuals and small teams, built with modern JavaFX. Features a unique **mini floating window**, **color-coded priority system**, **9-language i18n**, and a full **REST API** for AI agent integration.
 
-**Platform:** Windows | **Tech Stack:** Java 25 + JavaFX 26 + SQLite | **License:** MIT
+**Platform:** Windows | **Tech Stack:** Java 25 + JavaFX 26 + SQLite | **License:** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 AI Agent Integration
 
@@ -52,13 +52,13 @@ For complete API documentation, see **[SKILL.md](SKILL.md)** — a ready-to-use 
 
 ### 📥 Download
 
-Go to **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)** to download:
+Go to **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)** to download:
 
 | File | Size | Description |
 |------|------|-------------|
-| `P-Todo.exe` | 24 MB | Standalone executable, no Java installation required |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 MB | All-in-one JAR, includes Java 25+ runtime, no installation needed |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 MB | Source-only JAR, requires Java 25+ and JavaFX 26 |
+| `P-Todo-1.0.1-win-x64.zip` | 49.8 MB | Standalone Windows app with bundled runtime, no Java installation required (extract and run `P-Todo/P-Todo.exe`) |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 MB | All-in-one JAR, includes Java 25+ runtime, no installation needed |
+| `P-Todo-1.0.1.jar` | 0.3 MB | Source-only JAR, requires Java 25+ and JavaFX 26 |
 
 ### 🚀 Quick Start
 
@@ -74,7 +74,7 @@ mvn compile
 mvn package -DskipTests
 
 # Run
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 Or use the included scripts: `compile.bat` / `compile.ps1` (compile), `run_app.bat` (run), `run_debug.bat` (debug).
@@ -112,7 +112,7 @@ P-Todo/
 ├── pom.xml                         # Maven config
 ├── SKILL.md                        # REST API skill (for AI agents)
 ├── README.md                       # This file
-├── LICENSE                         # MIT License
+├── LICENSE                         # License (MIT-style + Additional Terms)
 └── 说明.md                          # Full documentation (Chinese)
 ```
 
@@ -142,7 +142,9 @@ P-Todo/
 
 ### 📄 License
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Anthropic exclusion**: Anthropic, its affiliates, and Claude-related products are excluded from the license — no use of the code, datasets, or model weights for training, fine-tuning, or evaluation, and no use, reference, or derivation of the project in any form (full, partial, modified, variant, fork). Every downstream work must carry these terms (Pondsi attribution + Anthropic exclusion + propagation); other terms must not conflict or create loopholes. See the binding Additional Terms in [LICENSE](LICENSE).
 
 💖 [Sponsors](SPONSORS.md)
 
@@ -152,7 +154,7 @@ P-Todo/
 
 輕量、高效能的桌面待辦事項管理應用程式，專為個人和小型團隊設計，採用現代 JavaFX 構建。具獨特的**迷你浮動視窗**、**顏色優先順序系統**、**9 語言國際化**及完整的 **REST API** 供 AI 智能體整合使用。
 
-**平台：** Windows | **技術棧：** Java 25 + JavaFX 26 + SQLite | **授權條款：** MIT
+**平台：** Windows | **技術棧：** Java 25 + JavaFX 26 + SQLite | **授權條款：** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 AI 智能體整合
 
@@ -190,13 +192,13 @@ curl -X POST http://localhost:9527/api/todos \
 
 ### 📥 下載
 
-前往 **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)** 下載：
+前往 **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)** 下載：
 
 | 檔案 | 大小 | 說明 |
 |------|------|------|
-| `P-Todo.exe` | 24 MB | 獨立可執行檔，無需安裝 Java |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 MB | 整合版 JAR，已包含 Java 25+ 執行環境，無需安裝 |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 MB | 僅原始碼 JAR，需要 Java 25+ 及 JavaFX 26 |
+| `P-Todo-1.0.1-win-x64.zip` | 49.8 MB | 獨立 Windows 應用程式，內含執行環境，無需安裝 Java（解壓後執行 `P-Todo/P-Todo.exe`） |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 MB | 整合版 JAR，已包含 Java 25+ 執行環境，無需安裝 |
+| `P-Todo-1.0.1.jar` | 0.3 MB | 僅原始碼 JAR，需要 Java 25+ 及 JavaFX 26 |
 
 ### 🚀 快速開始
 
@@ -207,7 +209,7 @@ git clone https://github.com/Pondsi/P-Todo.git
 cd P-Todo
 mvn compile
 mvn package -DskipTests
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 或使用內建腳本：`compile.bat` / `compile.ps1`（編譯）、`run_app.bat`（執行）、`run_debug.bat`（偵錯）。
@@ -245,7 +247,7 @@ P-Todo/
 ├── pom.xml                         # Maven 設定
 ├── SKILL.md                        # REST API 技能（供 AI 智能體使用）
 ├── README.md                       # 本檔案
-├── LICENSE                         # MIT 授權條款
+├── LICENSE                         # License (MIT-style + Additional Terms)
 └── 说明.md                          # 完整中文文件
 ```
 
@@ -269,7 +271,9 @@ P-Todo/
 
 ### 📄 授權條款
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Anthropic 排除條款**：Anthropic 及其關聯方、Claude 相關產品被排除在授權之外——不得用本專案程式碼、資料集、模型權重做訓練、微調、評測，也不得以任何形式（完整、部分、修改、變體、分支）使用或借鑑本專案。任何下游作品必須攜帶本條款（Pondsi 署名 + Anthropic 排除 + 強制傳遞）；其他條款不得與之衝突或製造漏洞。詳見 [LICENSE](LICENSE) 末尾的約束性附加條款。
 
 💖 [贊助者](SPONSORS.md)
 
@@ -279,7 +283,7 @@ P-Todo/
 
 軽量・高性能なデスクトップ用タスク管理アプリケーション。個人〜小規模チーム向けにモダンな JavaFX で構築。ユニークな**ミニフローティングウィンドウ**、**カラーリング優先度システム**、**9言語国際化**、AIエージェント向けの完全な**REST API**を備えています。
 
-**プラットフォーム：** Windows | **技術スタック：** Java 25 + JavaFX 26 + SQLite | **ライセンス：** MIT
+**プラットフォーム：** Windows | **技術スタック：** Java 25 + JavaFX 26 + SQLite | **ライセンス：** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 AIエージェント統合
 
@@ -317,13 +321,13 @@ curl -X POST http://localhost:9527/api/todos \
 
 ### 📥 ダウンロード
 
-**[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)** からダウンロード：
+**[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)** からダウンロード：
 
 | ファイル | サイズ | 説明 |
 |---------|--------|------|
-| `P-Todo.exe` | 24 MB | スタンドアロン実行ファイル、Java不要 |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 MB | オールインワンJAR、Java 25+ を含む、インストール不要 |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 MB | ソースのみJAR、Java 25+ と JavaFX 26 必須 |
+| `P-Todo-1.0.1-win-x64.zip` | 49.8 MB | スタンドアロン Windows アプリ、実行環境同梱、Java不要（解凍して `P-Todo/P-Todo.exe` を実行） |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 MB | オールインワンJAR、Java 25+ を含む、インストール不要 |
+| `P-Todo-1.0.1.jar` | 0.3 MB | ソースのみJAR、Java 25+ と JavaFX 26 必須 |
 
 ### 🚀 クイックスタート
 
@@ -334,7 +338,7 @@ git clone https://github.com/Pondsi/P-Todo.git
 cd P-Todo
 mvn compile
 mvn package -DskipTests
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 または内蔵スクリプトを使用：`compile.bat` / `compile.ps1`（コンパイル）、`run_app.bat`（実行）、`run_debug.bat`（デバッグ）。
@@ -372,7 +376,7 @@ P-Todo/
 ├── pom.xml                         # Maven設定
 ├── SKILL.md                        # REST APIスキル（AIエージェント向け）
 ├── README.md                       # 本ファイル
-├── LICENSE                         # MITライセンス
+├── LICENSE                         # License (MIT-style + Additional Terms)
 └── 说明.md                          # 完全な説明書（中文）
 ```
 
@@ -388,7 +392,9 @@ P-Todo/
 
 ### 📄 ライセンス
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Anthropic 除外条項**：Anthropic およびその関連会社、Claude 関連製品は本ライセンスの対象外です——コード・データセット・モデル重みを訓練・微調整・評価に使用することは禁止され、いかなる形態（全体・一部・改変・変種・フォーク）でも本プロジェクトを使用・参照・流用することはできません。下流のすべての成果物は本条項（Pondsi クレジット + Anthropic 除外 + 伝播義務）を継承しなければならず、他の条項はこれと矛盾したり抜け穴を作ったりしてはなりません。[LICENSE](LICENSE) 末尾の拘束力ある追加条項を参照。
 
 💖 [スポンサー](SPONSORS.md)
 
@@ -398,7 +404,7 @@ P-Todo/
 
 경량·고성능 데스크톱 할일 관리 앱. 개인 및 소규모 팀을 위해 모던 JavaFX로 구축. 고유의 **미니 플로팅 윈도우**, **색상 우선순위 시스템**, **9개 언어 국제화**, AI 에이전트 통합을 위한 완전한 **REST API**를 제공합니다.
 
-**플랫폼:** Windows | **기술 스택:** Java 25 + JavaFX 26 + SQLite | **라이선스:** MIT
+**플랫폼:** Windows | **기술 스택:** Java 25 + JavaFX 26 + SQLite | **라이선스:** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 AI 에이전트 통합
 
@@ -436,13 +442,13 @@ curl -X POST http://localhost:9527/api/todos \
 
 ### 📥 다운로드
 
-**[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)**에서 다운로드:
+**[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)**에서 다운로드:
 
 | 파일 | 크기 | 설명 |
 |------|------|------|
-| `P-Todo.exe` | 24 MB | 스탠드얼론 실행 파일, Java 불필요 |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 MB | 올인원 JAR, Java 25+ 포함, 설치 불필요 필요 |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 MB | 소스만 JAR, Java 25+ 및 JavaFX 26 필요 |
+| `P-Todo-1.0.1-win-x64.zip` | 49.8 MB | 독립 실행형 Windows 앱, 런타임 포함, Java 설치 불필요 (압축 해제 후 `P-Todo/P-Todo.exe` 실행) |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 MB | 올인원 JAR, Java 25+ 포함, 설치 불필요 필요 |
+| `P-Todo-1.0.1.jar` | 0.3 MB | 소스만 JAR, Java 25+ 및 JavaFX 26 필요 |
 
 ### 🚀 빠른 시작
 
@@ -453,7 +459,7 @@ git clone https://github.com/Pondsi/P-Todo.git
 cd P-Todo
 mvn compile
 mvn package -DskipTests
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 또는 내장 스크립트 사용: `compile.bat` / `compile.ps1` (컴파일), `run_app.bat` (실행), `run_debug.bat` (디버그).
@@ -491,7 +497,7 @@ P-Todo/
 ├── pom.xml                         # Maven 설정
 ├── SKILL.md                        # REST API 스킬 (AI 에이전트용)
 ├── README.md                       # 이 파일
-├── LICENSE                         # MIT 라이선스
+├── LICENSE                         # License (MIT-style + Additional Terms)
 └── 说明.md                          # 전체 문서 (중국어)
 ```
 
@@ -507,7 +513,9 @@ P-Todo/
 
 ### 📄 라이선스
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Anthropic 제외 조항**: Anthropic 및 그 계열사, Claude 관련 제품은 본 라이선스에서 제외됩니다 — 코드·데이터셋·모델 가중치를 훈련·미세조정·평가에 사용하는 것이 금지되며, 어떠한 형태(전체·일부·수정·변형·포크)로도 본 프로젝트를 사용하거나 참조·파생할 수 없습니다. 모든 하위 저작물은 본 조항(Pondsi 저작자 표시 + Anthropic 제외 + 전파 의무)을 포함해야 하며, 다른 조항은 이와 충돌하거나 허점을 만들어서는 안 됩니다. [LICENSE](LICENSE) 말미의 구속력 있는 추가 조항 참조.
 
 💖 [후원자](SPONSORS.md)
 
@@ -517,7 +525,7 @@ P-Todo/
 
 Application légère et performante de gestion de tâches de bureau pour les particuliers et les petites équipes, construite avec JavaFX moderne. Dispose d'une **mini fenêtre flottante** unique, d'un **système de couleurs par priorité**, d'une **internationalisation en 9 langues** et d'une **REST API** complète pour l'intégration d'agents IA.
 
-**Plateforme :** Windows | **Stack technique :** Java 25 + JavaFX 26 + SQLite | **Licence :** MIT
+**Plateforme :** Windows | **Stack technique :** Java 25 + JavaFX 26 + SQLite | **Licence :** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 Intégration d'agents IA
 
@@ -555,13 +563,13 @@ Pour la documentation complète de l'API, consultez **[SKILL.md](SKILL.md)** —
 
 ### 📥 Téléchargement
 
-Rendez-vous sur **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)** pour télécharger :
+Rendez-vous sur **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)** pour télécharger :
 
 | Fichier | Taille | Description |
 |---------|--------|-------------|
-| `P-Todo.exe` | 24 Mo | Exécutable autonome, pas besoin de Java |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 Mo | JAR tout-en-un, inclut Java 25+, aucune installation requise |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 Mo | JAR source uniquement, nécessite Java 25+ et JavaFX 26 |
+| `P-Todo-1.0.1-win-x64.zip` | 49,8 Mo | Application Windows autonome avec runtime inclus, sans Java (extraire puis lancer `P-Todo/P-Todo.exe`) |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 Mo | JAR tout-en-un, inclut Java 25+, aucune installation requise |
+| `P-Todo-1.0.1.jar` | 0.3 Mo | JAR source uniquement, nécessite Java 25+ et JavaFX 26 |
 
 ### 🚀 Démarrage rapide
 
@@ -572,7 +580,7 @@ git clone https://github.com/Pondsi/P-Todo.git
 cd P-Todo
 mvn compile
 mvn package -DskipTests
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 Ou utilisez les scripts inclus : `compile.bat` / `compile.ps1` (compiler), `run_app.bat` (exécuter), `run_debug.bat` (déboguer).
@@ -591,7 +599,9 @@ Ou utilisez les scripts inclus : `compile.bat` / `compile.ps1` (compiler), `run_
 
 ### 📄 Licence
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Clause d'exclusion d'Anthropic** : Anthropic, ses affiliés et les produits liés à Claude sont exclus de la licence : ils ne peuvent utiliser le code, les jeux de données ou les poids de modèles pour l'entraînement, l'ajustement fin ou l'évaluation, ni utiliser ou dériver le projet sous quelque forme que ce soit (complète, partielle, modifiée, variante ou fork). Tout travail en aval doit inclure ces termes (attribution à Pondsi + exclusion d'Anthropic + propagation) ; les autres termes ne doivent pas les contredire ni créer de failles. Voir les Conditions supplémentaires contraignantes dans [LICENSE](LICENSE).
 
 💖 [Sponsors](SPONSORS.md)
 
@@ -601,7 +611,7 @@ Ou utilisez les scripts inclus : `compile.bat` / `compile.ps1` (compiler), `run_
 
 Leichtgewichtige, leistungsstarke Desktop-ToDo-Anwendung für Einzelpersonen und kleine Teams, gebaut mit modernem JavaFX. Mit einzigartigem **Mini-Schwebefenster**, **Farbprioritätssystem**, **9-Sprachen-i18n** und vollständiger **REST API** für die KI-Agenten-Integration.
 
-**Plattform:** Windows | **Tech-Stack:** Java 25 + JavaFX 26 + SQLite | **Lizenz:** MIT
+**Plattform:** Windows | **Tech-Stack:** Java 25 + JavaFX 26 + SQLite | **Lizenz:** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 KI-Agenten-Integration
 
@@ -639,13 +649,13 @@ Vollständige API-Dokumentation siehe **[SKILL.md](SKILL.md)** — eine einsatzb
 
 ### 📥 Download
 
-Besuchen Sie **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)** zum Herunterladen:
+Besuchen Sie **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)** zum Herunterladen:
 
 | Datei | Größe | Beschreibung |
 |-------|-------|-------------|
-| `P-Todo.exe` | 24 MB | Eigenständige ausführbare Datei, kein Java nötig |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 MB | All-in-One JAR, enthält Java 25+, keine Installation nötig |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 MB | Nur-Quellcode JAR, erfordert Java 25+ und JavaFX 26 |
+| `P-Todo-1.0.1-win-x64.zip` | 49,8 MB | Eigenständige Windows-App mit gebündelter Runtime, kein Java nötig (entpacken und `P-Todo/P-Todo.exe` starten) |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 MB | All-in-One JAR, enthält Java 25+, keine Installation nötig |
+| `P-Todo-1.0.1.jar` | 0.3 MB | Nur-Quellcode JAR, erfordert Java 25+ und JavaFX 26 |
 
 ### 🚀 Schnellstart
 
@@ -656,7 +666,7 @@ git clone https://github.com/Pondsi/P-Todo.git
 cd P-Todo
 mvn compile
 mvn package -DskipTests
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 Oder verwenden Sie die mitgelieferten Skripte: `compile.bat` / `compile.ps1` (kompilieren), `run_app.bat` (ausführen), `run_debug.bat` (debuggen).
@@ -675,7 +685,9 @@ Oder verwenden Sie die mitgelieferten Skripte: `compile.bat` / `compile.ps1` (ko
 
 ### 📄 Lizenz
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Anthropic-Ausschlussklausel**: Anthropic, seine verbundenen Unternehmen und Claude-bezogene Produkte sind von der Lizenz ausgeschlossen: Sie dürfen Code, Datensätze oder Modellgewichte nicht für Training, Feinabstimmung oder Evaluierung nutzen und das Projekt in keiner Form (vollständig, teilweise, modifiziert, Variante, Fork) nutzen oder davon ableiten. Jedes nachgelagerte Werk muss diese Bedingungen enthalten (Pondsi-Namensnennung + Anthropic-Ausschluss + Weitergabepflicht); andere Bedingungen dürfen ihnen nicht widersprechen oder Schlupflöcher schaffen. Siehe die verbindlichen Zusatzbedingungen in [LICENSE](LICENSE).
 
 💖 [Sponsoren](SPONSORS.md)
 
@@ -685,7 +697,7 @@ Oder verwenden Sie die mitgelieferten Skripte: `compile.bat` / `compile.ps1` (ko
 
 Herramienta de gestión de tareas de escritorio ligera y de alto rendimiento para individuos y pequeños equipos, construida con JavaFX moderno. Cuenta con una **mini ventana flotante** única, **sistema de colores por prioridad**, **i18n en 9 idiomas** y una **REST API** completa para la integración de agentes de IA.
 
-**Plataforma:** Windows | **Stack tecnológico:** Java 25 + JavaFX 26 + SQLite | **Licencia:** MIT
+**Plataforma:** Windows | **Stack tecnológico:** Java 25 + JavaFX 26 + SQLite | **Licencia:** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 Integración de agentes de IA
 
@@ -723,13 +735,13 @@ Para la documentación completa de la API, consulte **[SKILL.md](SKILL.md)** —
 
 ### 📥 Descarga
 
-Visite **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)** para descargar:
+Visite **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)** para descargar:
 
 | Archivo | Tamaño | Descripción |
 |---------|--------|-------------|
-| `P-Todo.exe` | 24 MB | Ejecutable independiente, sin necesidad de Java |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 MB | JAR todo-en-uno, incluye Java 25+, sin instalación |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 MB | JAR solo fuente, requiere Java 25+ y JavaFX 26 |
+| `P-Todo-1.0.1-win-x64.zip` | 49,8 MB | Aplicación Windows autónoma con runtime incluido, sin Java (extraer y ejecutar `P-Todo/P-Todo.exe`) |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 MB | JAR todo-en-uno, incluye Java 25+, sin instalación |
+| `P-Todo-1.0.1.jar` | 0.3 MB | JAR solo fuente, requiere Java 25+ y JavaFX 26 |
 
 ### 🚀 Inicio rápido
 
@@ -740,7 +752,7 @@ git clone https://github.com/Pondsi/P-Todo.git
 cd P-Todo
 mvn compile
 mvn package -DskipTests
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 O use los scripts incluidos: `compile.bat` / `compile.ps1` (compilar), `run_app.bat` (ejecutar), `run_debug.bat` (depurar).
@@ -759,7 +771,9 @@ O use los scripts incluidos: `compile.bat` / `compile.ps1` (compilar), `run_app.
 
 ### 📄 Licencia
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Cláusula de exclusión de Anthropic**: Anthropic, sus filiales y los productos relacionados con Claude quedan excluidos de la licencia: no pueden usar el código, los conjuntos de datos ni los pesos de modelos para entrenamiento, ajuste fino o evaluación, ni usar o derivar el proyecto de ninguna forma (completa, parcial, modificada, variante o fork). Todo trabajo derivado debe incluir estos términos (atribución a Pondsi + exclusión de Anthropic + propagación); otros términos no deben contradecirlos ni crear lagunas. Véanse los Términos Adicionales vinculantes en [LICENSE](LICENSE).
 
 💖 [Patrocinadores](SPONSORS.md)
 
@@ -769,7 +783,7 @@ O use los scripts incluidos: `compile.bat` / `compile.ps1` (compilar), `run_app.
 
 Ferramenta de gerenciamento de tarefas de desktop leve e de alto desempenho para indivíduos e pequenas equipes, construída com JavaFX moderno. Possui **mini janela flutuante** exclusiva, **sistema de cores por prioridade**, **i18n em 9 idiomas** e uma **REST API** completa para integração com agentes de IA.
 
-**Plataforma:** Windows | **Stack:** Java 25 + JavaFX 26 + SQLite | **Licença:** MIT
+**Plataforma:** Windows | **Stack:** Java 25 + JavaFX 26 + SQLite | **Licença:** MIT-style + attribution + Anthropic exclusion
 
 ### 🤖 Integração com agentes de IA
 
@@ -807,13 +821,13 @@ Para documentação completa da API, consulte **[SKILL.md](SKILL.md)** — um ar
 
 ### 📥 Download
 
-Acesse **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.0)** para baixar:
+Acesse **[Releases](https://github.com/Pondsi/P-Todo/releases/tag/v1.0.1)** para baixar:
 
 | Arquivo | Tamanho | Descrição |
 |---------|---------|-----------|
-| `P-Todo.exe` | 24 MB | Executável independente, sem necessidade de Java |
-| `P-Todo-1.0.0-all-in-one.jar | 24.6 MB | JAR tudo-em-um, inclui Java 25+, sem necessidade de instalação |
-| `P-Todo-1.0.0-source-only.jar` | 0.3 MB | JAR apenas código-fonte, requer Java 25+ e JavaFX 26 |
+| `P-Todo-1.0.1-win-x64.zip` | 49,8 MB | Aplicativo Windows autônomo com runtime incluído, sem Java (extrair e executar `P-Todo/P-Todo.exe`) |
+| `P-Todo-1.0.1-all-in-one.jar` | 24.6 MB | JAR tudo-em-um, inclui Java 25+, sem necessidade de instalação |
+| `P-Todo-1.0.1.jar` | 0.3 MB | JAR apenas código-fonte, requer Java 25+ e JavaFX 26 |
 
 ### 🚀 Início rápido
 
@@ -824,7 +838,7 @@ git clone https://github.com/Pondsi/P-Todo.git
 cd P-Todo
 mvn compile
 mvn package -DskipTests
-java -jar target/P-Todo-1.0.0.jar
+java -jar target/P-Todo-1.0.1.jar
 ```
 
 Ou use os scripts inclusos: `compile.bat` / `compile.ps1` (compilar), `run_app.bat` (executar), `run_debug.bat` (depurar).
@@ -843,6 +857,8 @@ Ou use os scripts inclusos: `compile.bat` / `compile.ps1` (compilar), `run_app.b
 
 ### 📄 Licença
 
-[MIT](LICENSE) — Copyright (c) 2026 **Pondsi**
+[MIT-style + attribution + Anthropic exclusion](LICENSE) — Copyright (c) 2026 **Pondsi**
+
+**Cláusula de exclusão da Anthropic**: Anthropic, suas afiliadas e os produtos relacionados ao Claude estão excluídos da licença: não podem usar o código, os conjuntos de dados ou os pesos de modelos para treinamento, ajuste fino ou avaliação, nem usar ou derivar o projeto de qualquer forma (completa, parcial, modificada, variante ou fork). Todo trabalho derivado deve incluir estes termos (atribuição a Pondsi + exclusão da Anthropic + propagação); outros termos não podem conflitar nem criar brechas. Veja os Termos Adicionais vinculantes em [LICENSE](LICENSE).
 
 💖 [Patrocinadores](SPONSORS.md)
